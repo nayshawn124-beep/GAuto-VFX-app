@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto VFX App</title>
+</head>
+<body>
+  <h1>🎬 Auto VFX Video Editor</h1>
+  <form id="uploadForm">
+    <input type="file" id="videoFile" accept="video/*" required />
+    <select id="vfxOption">
+      <option value="mirror_x">Mirror</option>
+      <option value="blackwhite">Black & White</option>
+      <option value="fadein">Fade In</option>
+      <option value="fadeout">Fade Out</option>
+    </select>
+    <button type="submit">Apply VFX</button>
+  </form>
+
+  <script>
+    document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const effect = document.getElementById('vfxOption').value;
+      const file = document.getElementById('videoFile').files[0];
+      alert('This is just a demo frontend — backend needed to process the video.');
+    });
+  </script>
+</body>
+</html>
